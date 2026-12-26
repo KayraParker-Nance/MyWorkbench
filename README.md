@@ -1,6 +1,6 @@
 # My Workbench
 An application for organising components and projects
-# TODO
+## TODO
 - Home screen
-# Resources
+## Resources
 [MaterialCardView](https://developer.android.com/reference/com/google/android/material/card/MaterialCardView)
