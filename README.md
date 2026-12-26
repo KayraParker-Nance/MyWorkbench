@@ -3,4 +3,4 @@ An application for organising components and projects
 ## TODO
 - Home screen
 ## Resources
-[MaterialCardView](https://developer.android.com/reference/com/google/android/material/card/MaterialCardView)
+[Material Components](https://m3.material.io/components)
