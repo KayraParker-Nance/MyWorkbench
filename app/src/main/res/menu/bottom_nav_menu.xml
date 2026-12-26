@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_component_list"
+        android:icon="@drawable/pen_and_ruler"
+        android:title="@string/components"/>
+    <item
+        android:id="@+id/nav_project_list"
+        android:icon="@drawable/projects"
+        android:title="@string/projects"/>
+    <item
+        android:id="@+id/nav_shopping_list"
+        android:icon="@drawable/list"
+        android:title="@string/shopping"/>
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/settings"
+        android:title="@string/settings"/>
+</menu>
